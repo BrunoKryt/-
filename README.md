@@ -1,5 +1,5 @@
 # RustStoria
-
+https://courageous-duckanoo-5650c3.netlify.app/updates.html
 Многостраничный двуязычный (RU/EN) фан-портал по Rust: энциклопедия, инструменты, коллекции и дневник разработки.
 
 > Фанатский проект. Не связан с Facepunch Studios. Rust и связанные материалы принадлежат Facepunch Studios Ltd.
